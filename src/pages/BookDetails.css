@@ -1,0 +1,73 @@
+/* BookDetails.css */
+
+.book-details-page {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.details-card {
+  display: flex;
+  gap: 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+.details-cover {
+  width: 220px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.details-info {
+  flex: 1;
+  min-width: 240px;
+}
+
+.details-category {
+  display: inline-block;
+  background-color: #f1e6d2;
+  color: #8a5a2c;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.details-author {
+  color: #666;
+  font-weight: 500;
+  margin-top: 0;
+}
+
+.details-rating {
+  font-size: 1rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.details-description {
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.back-btn {
+  display: inline-block;
+  background-color: #2c1810;
+  color: #fdf6e3;
+  border: none;
+  text-decoration: none;
+  padding: 0.55rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background-color: #a5651e;
+}
